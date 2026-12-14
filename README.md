@@ -1,12 +1,14 @@
 # KadaknathGR: A Multi-Tissue Transcriptomic Resource for the Indigenous Kadaknath Chicken
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25189070.svg)](https://doi.org/10.5281/zenodo.25189070)
 [![Data License: CC BY 4.0](https://img.shields.io/badge/Data_License-CC_BY_4.0-blue.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![NCBI BioProject](https://img.shields.io/badge/NCBI_BioProject-PRJNA970558-007ec6.svg)](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA970558)
 [![NCBI SRA](https://img.shields.io/badge/NCBI_SRA-SRR24519259--SRR24519273-059669.svg)](https://www.ncbi.nlm.nih.gov/sra?term=PRJNA970558)
 [![Reference Genome](https://img.shields.io/badge/Reference-GRCg7b_Ensembl_113-475569.svg)](https://www.ensembl.org/Gallus_gallus/Info/Index)
 [![Database Portal](https://img.shields.io/badge/Database_Portal-KadaknathGRdb-0284c7.svg)](https://kgrdb.icar-dpr.cdfd.org.in)
-[![Release](https://img.shields.io/badge/Release-v1.0.0-1e40af.svg)](https://github.com/lgi-cdfd/kgrdb)
-<!-- Zenodo DOI badge will be inserted here immediately upon Zenodo v1.0.0 sync -->
+[![Release](https://img.shields.io/badge/Release-v1.0.0-1e40af.svg)](https://github.com/lgi-cdfd/kgrdb/releases/tag/v1.0.0)
+
+**Zenodo DOI (v1.0.0):** `10.5281/zenodo.25189070` ([https://doi.org/10.5281/zenodo.25189070](https://doi.org/10.5281/zenodo.25189070)) | **Concept DOI (All Versions):** `10.5281/zenodo.25189069` ([https://doi.org/10.5281/zenodo.25189069](https://doi.org/10.5281/zenodo.25189069))
 
 ---
 

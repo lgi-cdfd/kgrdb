@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use KadaknathGR data, metadata, or web resources, please cite the following work."
 title: "KadaknathGR: A Multi-Tissue Transcriptomic Resource for the Indigenous Kadaknath Chicken"
 version: "1.0.0"
+doi: "10.5281/zenodo.25189070"
 date-released: "2026-12-14"
 url: "https://kgrdb.icar-dpr.cdfd.org.in"
 repository-code: "https://github.com/lgi-cdfd/kgrdb"
