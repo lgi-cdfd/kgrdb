@@ -1,0 +1,73 @@
+{
+  "title": "KadaknathGR: A Multi-Tissue Transcriptomic Resource for the Indigenous Kadaknath Chicken (Release 1.0)",
+  "upload_type": "dataset",
+  "description": "Multi-tissue transcriptomic resource generated from 15 tissues of two 20-week-old female indigenous Indian Kadaknath chickens (Gallus gallus domesticus; NCBI BioProject PRJNA970558). Includes 105,840 integrated transcript models (46,949 loci), 46,420 representative sequences, 119,220 predicted ORFs, functional annotations, 13,054 tiered lncRNA candidates, 5,592 candidate splice isoforms, and 122,201 transcriptomic SSRs (109,271 with designed primer pairs). Companion web portal: https://kgrdb.icar-dpr.cdfd.org.in.",
+  "creators": [
+    {
+      "name": "Yadav, S. P.",
+      "affiliation": "ICAR-Directorate of Poultry Research, Hyderabad, India"
+    },
+    {
+      "name": "Mahato, A. K.",
+      "affiliation": "BRIC-Centre for DNA Fingerprinting and Diagnostics, Hyderabad, India"
+    },
+    {
+      "name": "Ramesh, E.",
+      "affiliation": "BRIC-Centre for DNA Fingerprinting and Diagnostics, Hyderabad, India"
+    },
+    {
+      "name": "Paul, S. S.",
+      "affiliation": "ICAR-Directorate of Poultry Research, Hyderabad, India"
+    },
+    {
+      "name": "Jayakumar, S.",
+      "affiliation": "ICAR-Directorate of Poultry Research, Hyderabad, India"
+    },
+    {
+      "name": "Chatterjee, R. N.",
+      "affiliation": "ICAR-Directorate of Poultry Research, Hyderabad, India"
+    },
+    {
+      "name": "Reddy, M. R.",
+      "affiliation": "ICAR-Directorate of Poultry Research, Hyderabad, India"
+    },
+    {
+      "name": "Kushwaha, P.",
+      "affiliation": "BRIC-Centre for DNA Fingerprinting and Diagnostics, Hyderabad, India"
+    },
+    {
+      "name": "Prince, L. L.",
+      "affiliation": "ICAR-Directorate of Poultry Research, Hyderabad, India"
+    },
+    {
+      "name": "Rajkumar, U.",
+      "affiliation": "ICAR-Directorate of Poultry Research, Hyderabad, India"
+    }
+  ],
+  "keywords": [
+    "Kadaknath",
+    "Gallus gallus domesticus",
+    "Transcriptome",
+    "RNA-Seq",
+    "Fibromelanosis",
+    "lncRNA",
+    "SSR",
+    "GRCg7b",
+    "Poultry Genomics"
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA970558",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://kgrdb.icar-dpr.cdfd.org.in",
+      "relation": "isSupplementedBy",
+      "resource_type": "software"
+    }
+  ],
+  "notes": "Funded by Indian Council of Agricultural Research (ICAR), Department of Agricultural Research and Education (DARE), Government of India, under project ANSCDPRSIL202000100071."
+}

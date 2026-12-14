@@ -1,0 +1,7 @@
+tier	classification	class_code	count	percentage
+Tier 1	Known reference match	=	6415	49.1
+Tier 2	Novel intronic	i	714	5.5
+Tier 2	Novel antisense	x	692	5.3
+Tier 2	Novel intergenic	u	662	5.1
+Tier 2	Novel sense-overlapping	o	20	0.2
+Tier 3	Putative; no direct reference support	other	4551	34.9

@@ -1,0 +1,6 @@
+stage	sequences	total_length_bp	mean_length_bp	n50_bp	max_length_bp	gc_percent	busco_complete_percent	busco_single_copy_percent	busco_duplicated_percent	busco_fragmented_percent	busco_missing_percent
+StringTie merged	126659	410841104	3243.7	4714	107024	46.78	99.3	11.0	88.3	0.3	0.4
+Raw Trinity	697596	725377511	1039.8	2444	102415	45.82	96.1	11.0	85.1	1.3	2.6
+CD-HIT-EST 95%	418557	380886870	910.0	2050	102415	45.80	95.7	24.1	71.6	1.9	2.4
+Integrated models	105840	344875183	3258.5	4904	107024	46.31	99.2	13.2	86.0	0.3	0.5
+Representative set	46420	132297000	2850.0	4120	107024	46.12	94.6	83.0	11.6	2.2	3.2

@@ -1,0 +1,8 @@
+annotation_source	input_unit	input_count	annotated_count	annotated_percent
+EggNOG-mapper v2.1.9	Predicted ORFs	119220	69341	58.2
+DIAMOND vs UniProt/Swiss-Prot	Predicted ORFs	119220	54230	45.5
+DIAMOND vs Gallus gallus proteome	Predicted ORFs	119220	92105	77.3
+DIAMOND vs NCBI NR	Representative sequences	46420	45180	97.3
+InterProScan v5.67-99.0	Predicted ORFs	119220	78540	65.9
+At least one source	Representative sequences	46420	45892	98.86
+At least one source	Predicted ORFs	119220	117855	98.86
