@@ -1,11 +1,23 @@
 # KadaknathGR: A Multi-Tissue Transcriptomic Resource for the Indigenous Kadaknath Chicken
 
-**Zenodo Archive DOI:** Pending Zenodo release synchronization (will be updated immediately upon Zenodo hook activation)
-**Release Version:** 1.0.0
-**NCBI BioProject:** [PRJNA970558](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA970558) (SRA Runs: SRR24519259-SRR24519273)
-**Web Portal:** [https://kgrdb.icar-dpr.cdfd.org.in](https://kgrdb.icar-dpr.cdfd.org.in)
-**Reference Genome:** *Gallus gallus* GRCg7b (Ensembl Release 113)
-**License:** CC-BY-4.0 (Data & Documentation)
+[![Data License: CC BY 4.0](https://img.shields.io/badge/Data_License-CC_BY_4.0-blue.svg)](https://creativecommons.org/licenses/by/4.0/)
+[![NCBI BioProject](https://img.shields.io/badge/NCBI_BioProject-PRJNA970558-007ec6.svg)](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA970558)
+[![NCBI SRA](https://img.shields.io/badge/NCBI_SRA-SRR24519259--SRR24519273-059669.svg)](https://www.ncbi.nlm.nih.gov/sra?term=PRJNA970558)
+[![Reference Genome](https://img.shields.io/badge/Reference-GRCg7b_Ensembl_113-475569.svg)](https://www.ensembl.org/Gallus_gallus/Info/Index)
+[![Database Portal](https://img.shields.io/badge/Database_Portal-KadaknathGRdb-0284c7.svg)](https://kgrdb.icar-dpr.cdfd.org.in)
+[![Release](https://img.shields.io/badge/Release-v1.0.0-1e40af.svg)](https://github.com/lgi-cdfd/kgrdb)
+<!-- Zenodo DOI badge will be inserted here immediately upon Zenodo v1.0.0 sync -->
+
+---
+
+## Authors & Affiliations
+
+**S. P. Yadav**<sup>1\*</sup>, **A. K. Mahato**<sup>2\*</sup>, **E. Ramesh**<sup>2\*</sup>, **S. S. Paul**<sup>1</sup>, **S. Jayakumar**<sup>1</sup>, **R. N. Chatterjee**<sup>1</sup>, **M. R. Reddy**<sup>1</sup>, **P. Kushwaha**<sup>2</sup>, **L. L. Prince**<sup>1</sup>, **U. Rajkumar**<sup>1</sup>
+
+1. **ICAR-Directorate of Poultry Research (ICAR-DPR)**, Rajendranagar, Hyderabad, India
+2. **BRIC-Centre for DNA Fingerprinting and Diagnostics (BRIC-CDFD)**, Uppal, Hyderabad, India
+
+<sup>\*</sup>These authors contributed equally. Correspondence: `yadav.satyapal@gmail.com` or `ajaybioinfo@gmail.com`
 
 ---
 
